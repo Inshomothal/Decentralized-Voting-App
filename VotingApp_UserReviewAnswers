@@ -1,0 +1,5 @@
+Q1: In your HelloWorld.sol contract, what's the difference between the updateMessage() function and the getMessageLength() function in terms of blockchain interaction?
+
+User_A1: ~~updateMessage() is a function that will cost gas to execute while getMessageLength is a function that will not.~~
+
+Copilot_A1: updateMessage() is a state-changing function (considered a transaction) that costs gas and modifies the blockchain storage. getMessageLength() is a read function that doesn't cost gas or change the state. What I noticed is that Copilot also emphasized that this function can be called externally, however both functions can be called externally. This is a similarity but still noted for the emphasis. 

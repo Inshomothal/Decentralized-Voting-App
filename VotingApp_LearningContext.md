@@ -1,0 +1,158 @@
+# 🗳️ Decentralized Voting App — Learning Tracker & Project Context
+
+## 🎯 Project Goal
+
+This project is a **structured, professional-level learning exercise** focused on building a **Decentralized Voting App (dApp)** using:
+
+- **Solidity** for smart contracts
+- **Hardhat** for development/testing/deployment
+- **TypeScript** and **Ethers.js** for frontend/backend integration
+- **Visual Studio Code** as the IDE
+- **Mermaid** syntax for visual diagrams (user is using [MermaidChart](https://mermaidchart.com) in a browser tab)
+
+> 📌 The goal is not just to build a working app, but to **understand the stack deeply**, reinforce learning with exercises, quizzes, and diagrams, and follow professional development practices.
+
+---
+
+## 🧠 Learning Preferences
+
+The user (Trevon Collins) prefers:
+
+- **Examples and guided exercises** with checkpoints and questions
+- **Retention tools**: Concept comparisons, side-by-side tables, and quizzes
+- **Recommended extensions with explanations**
+- **Accurate terminology** and industry-level workflows
+- **Directness** over overexplaining
+- Switching between **ChatGPT** and **GitHub Copilot** during VS Code work
+
+---
+
+## ✅ Current Setup Choices
+
+| Component           | Decision                              | Notes                                                  |
+|---------------------|----------------------------------------|---------------------------------------------------------|
+| IDE                 | Visual Studio Code                     | Lightweight, supports all required tooling              |
+| VS Code Extensions  | `Solidity`, `Prettier`, `Hardhat`, `Rainbow Brackets`, `Live Server` | Explained and justified with alternatives              |
+| Project Type        | **TypeScript Project** (via Hardhat)   | Encouraged for professional development + static typing |
+| Blockchain Library  | **Ethers.js**                          | Viem noted but deferred due to complexity                |
+| Diagram Format      | **Mermaid syntax**                     | Used for all architecture diagrams                      |
+
+---
+
+## 📁 Project Status
+
+| Stage                 | Status    | Details                                                       |
+|-----------------------|-----------|---------------------------------------------------------------|
+| Hardhat Init          | ✅ Done    | TypeScript project created                                    |
+| Extensions Installed  | ✅ Done    | All recommended VS Code extensions installed                  |
+| Hello World Contract  | ✅ Done    | Created, compiled successfully with Hardhat                  |
+| Local Deployment      | 🔜 Next    | Deploy HelloWorld.sol to local Hardhat network               |
+| Contract Testing      | ⏳ Pending | Write tests for HelloWorld.sol                               |
+| Voting App Design     | ⏳ Pending | Contract architecture not yet discussed or implemented        |
+
+---
+
+## 🔍 Concepts Understood So Far
+
+- Purpose of `hardhat.config.ts`
+- Differences between JavaScript and TypeScript for Web3
+- What Viem is and why it's not used (for now)
+- Solidity basics, role of constructors, and use of `memory`, `public`
+- **Solidity visibility modifiers**: `public`, `external`, `view`, `pure`
+- **Function modifiers**: `view` (read-only, free externally), `pure` (no state access)
+- **Solidity naming conventions**: camelCase for variables, _camelCase for parameters
+- **String handling**: `bytes(string).length` for string length in Solidity
+- **State vs memory**: Storage on blockchain vs temporary function memory
+- **Contract compilation**: Successfully compiled HelloWorld.sol with Hardhat
+- **Generated artifacts**: Understanding of bytecode and TypeScript typings generation
+- Web3 app architecture via Mermaid:
+
+```mermaid
+graph TD
+    UIFrontend["Frontend (React / HTML)"]
+    Web3Lib["Web3 Library (Ethers.js / Web3.js)"]
+    SmartContracts["Smart Contracts (Solidity)"]
+    BlockchainLayer["Blockchain Layer (Ethereum / Testnet)"]
+
+    UIFrontend --> Web3Lib
+    Web3Lib --> SmartContracts
+    SmartContracts --> BlockchainLayer
+```
+
+---
+
+## 🔁 Learning Path Ahead
+
+1. ✅ Set up project (Complete)
+2. ✅ Write `HelloWorld.sol` and compile (Complete)
+3. 🔜 Deploy HelloWorld.sol locally and test interaction
+4. ✍️ Write comprehensive tests for HelloWorld contract
+5. 🔒 Learn smart contract security (reentrancy, gas, validation)
+6. ⚙️ Design and implement voting logic
+7. 🧪 Test voting contracts using Hardhat
+8. 🌐 Integrate frontend (React or HTML + Ethers.js)
+9. 🚀 Deploy to Sepolia testnet
+10. 📦 Polish for production (CI/CD, documentation, audit notes)
+
+---
+
+## 📂 Current Project Structure
+
+```
+Decentralized-Voting-App/
+├── contracts/
+│   ├── HelloWorld.sol (✅ Complete - basic contract with state, constructor, functions)
+│   └── Lock.sol (default Hardhat template)
+├── ignition/modules/
+│   └── Lock.ts (deployment script template)
+├── test/
+│   └── Lock.ts (comprehensive test suite example)
+├── artifacts/ (generated by compilation)
+├── typechain-types/ (generated TypeScript interfaces)
+├── hardhat.config.ts (Solidity 0.8.28 configured)
+├── package.json (Hardhat toolbox setup)
+├── tsconfig.json (TypeScript configuration)
+├── VotingApp_LearningContext.md (this file)
+└── CHAT_CONTEXT.md (session handoff context)
+```
+
+---
+
+## 🎯 Current Session Context (for AI Handoffs)
+
+### Recent Accomplishments
+- **HelloWorld.sol Contract**: Created complete contract with:
+  - State variable: `string public message`
+  - Constructor with parameter initialization
+  - Update function: `updateMessage(string memory _newMessage)`
+  - View function: `getMessageLength()` returns `uint256`
+- **Successful Compilation**: `npx hardhat compile` executed without errors
+- **Generated Artifacts**: TypeScript typings and bytecode created
+
+### Learning Approach Being Used
+- **Step-by-step code examples** with manual typing practice
+- **Checkpoint questions** after each concept
+- **Immediate clarification** of Solidity concepts
+- **Hybrid update strategy** for this learning context file
+
+### Next Immediate Steps
+- Deploy HelloWorld.sol to local Hardhat network
+- Test contract interaction (read/write functions)
+- Write proper test suite for HelloWorld contract
+
+### AI Assistant Notes
+- User prefers **Agent mode** for learning (shows code blocks, no auto-editing)
+- Proactively suggest context file updates after milestones
+- Explain concepts with **comparison tables** and **retention tools**
+- Follow **TypeScript and Solidity best practices**
+
+### 🧠 **Learning Session Guidelines**
+- **Break down complex tasks into structured lessons** with clear learning objectives
+- **Ask review questions throughout conversations** to ensure concept retention
+- **Include checkpoint questions** after each major concept or step
+- **Use retention tools**: comparison tables, concept summaries, and practical exercises
+- **Encourage manual typing practice** rather than copy-paste for muscle memory
+- **Validate understanding** before moving to next concept
+- **Connect new concepts** to previously learned material
+
+---

@@ -1,0 +1,16 @@
+{
+  "name": "decentralized-voting-app",
+  "version": "1.0.0",
+  "description": "This is a decentralized voting application built on Ethereum using Hardhat. It allows users to create and participate in polls securely and transparently.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Trevon Collins",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.0.0",
+    "hardhat": "^2.25.0"
+  }
+}
